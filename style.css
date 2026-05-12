@@ -1,11 +1,14 @@
 body {
     background-color: #0c4141;
-    display: flex;
-    justify-content: center; /* Centers horizontally */
-    align-items: center;     /* Centers vertically */
     min-height: 100vh;       /* Makes the body at least as tall as the screen */
     margin: 0;               /* Removes default browser spacing */
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1 row);
+    gap: 20px;
 }
 
 .card {
@@ -31,4 +34,11 @@ a {
 
 .dark-mode{
     background-color: #000;
-    color: #FFF;}
+    color: #FFF;
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
